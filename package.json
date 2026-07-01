@@ -1,0 +1,10 @@
+{
+  "name": "opencli-plugin-dingokr",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "叮当OKR (dingokr.dingteam.com) 的 opencli adapter：读/改/增 目标与 KR。",
+  "license": "MIT",
+  "peerDependencies": {
+    "@jackwener/opencli": ">=1.8.4"
+  }
+}

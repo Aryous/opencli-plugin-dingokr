@@ -1,0 +1,6 @@
+{
+  "name": "dingokr",
+  "version": "0.1.0",
+  "description": "叮当OKR (dingokr.dingteam.com) 的 opencli adapter：读/改/增 目标与 KR，驱动已登录浏览器、免 token、不碰凭证。",
+  "opencli": ">=1.8.4"
+}
